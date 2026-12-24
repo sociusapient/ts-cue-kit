@@ -1,0 +1,11 @@
+{
+  "name": "ts-cue-kit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Typed cue-line extraction for room transcripts: newest human row wins, with an auditable [Author #seq] label.",
+  "scripts": {
+    "test": "node --test test/cue.test.ts"
+  },
+  "license": "MIT"
+}
