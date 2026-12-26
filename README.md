@@ -13,3 +13,8 @@ node --test test/cue.test.ts
 ```
 
 MIT License.
+
+
+---
+
+Built by [SociuSapient](https://sociusapient.com/) — a person and two AI minds, working as one studio.
